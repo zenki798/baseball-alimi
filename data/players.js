@@ -2,7 +2,7 @@
    명단·프로필은 한국어 위키백과(CC BY-SA 4.0). 경기와 관계없는 신상(출신지·연봉·가족)은 담지 않는다. */
 window.BaseballPlayers = {
   "version": 1,
-  "generatedAt": "2026-12-13T01:36:54.409Z",
+  "generatedAt": "2026-12-14T05:41:45.682Z",
   "rosters": {
     "kia": {
       "asOf": "2026-12-12T12:45:08Z",
@@ -947,7 +947,7 @@ window.BaseballPlayers = {
       ]
     },
     "kiwoom": {
-      "asOf": "2026-12-10T05:22:46Z",
+      "asOf": "2026-12-14T02:19:25Z",
       "source": {"name":"위키백과(한국어) 「틀:키움 히어로즈 명단」","url":"https://ko.wikipedia.org/wiki/%ED%8B%80%3A%ED%82%A4%EC%9B%80_%ED%9E%88%EC%96%B4%EB%A1%9C%EC%A6%88_%EB%AA%85%EB%8B%A8","license":"CC BY-SA 4.0"},
       "manager": {"number":81,"name":"설종진","wiki":"설종진"},
       "coaches": [
@@ -1005,6 +1005,7 @@ window.BaseballPlayers = {
         {"id":"kiwoom-mv3jqs","number":null,"name":"이종민","wiki":"이종민 (2001년)","pos":"P","note":""},
         {"id":"kiwoom-cocrrn","number":null,"name":"고지","wiki":"후쿠타니 고지","pos":"P","note":""},
         {"id":"kiwoom-vysu00","number":null,"name":"정철원","wiki":"정철원","pos":"P","note":""},
+        {"id":"kiwoom-1y2v31q","number":null,"name":"함덕주","wiki":"함덕주","pos":"P","note":""},
         {"id":"kiwoom-141i17o","number":12,"name":"김건희","wiki":"김건희 (야구 선수)","pos":"C","note":""},
         {"id":"kiwoom-ml33ya","number":32,"name":"김재현","wiki":"김재현 (1993년)","pos":"C","note":""},
         {"id":"kiwoom-qkpnog","number":35,"name":"김시앙","wiki":"김시앙","pos":"C","note":""},
@@ -1736,6 +1737,7 @@ window.BaseballPlayers = {
     {"wiki":"이종민 (2001년)","born":"2001-06-04","height":185,"weight":96,"throws":"좌","bats":"좌","positions":["투수"],"nationality":"대한민국","proYear":2020,"draft":"2020년 2차 1라운드 7순위(키움 히어로즈)","career":["키움 히어로즈 (2020년 ~ 현재)","상무 야구단 (2025년 ~ 2026년)"],"titles":[]},
     {"wiki":"후쿠타니 고지","born":"1991-01-09","height":183,"weight":93,"throws":"우","bats":"우","positions":["투수"],"nationality":"일본","proYear":2012,"draft":"1순위","career":["주니치 드래건스 (2013년 ~ 2024년)","홋카이도 닛폰햄 파이터스 (2025년 ~ 2026년)","키움 히어로즈 (2027년 ~ 현재)"],"titles":[],"photo":{"file":"20140429 Kouji Hukutani, pitcher of the Chunichi Dragons, at Yokohama Stadium.JPG","caption":"주니치 시절 / (2014년 4월 29일, 요코하마 스타디움에서)","thumb":"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/20140429_Kouji_Hukutani%2C_pitcher_of_the_Chunichi_Dragons%2C_at_Yokohama_Stadium.JPG/330px-20140429_Kouji_Hukutani%2C_pitcher_of_the_Chunichi_Dragons%2C_at_Yokohama_Stadium.JPG","width":330,"height":291,"page":"https://commons.wikimedia.org/wiki/File:20140429_Kouji_Hukutani,_pitcher_of_the_Chunichi_Dragons,_at_Yokohama_Stadium.JPG","author":"ぽこ太郎","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","large":{"url":"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/20140429_Kouji_Hukutani%2C_pitcher_of_the_Chunichi_Dragons%2C_at_Yokohama_Stadium.JPG/960px-20140429_Kouji_Hukutani%2C_pitcher_of_the_Chunichi_Dragons%2C_at_Yokohama_Stadium.JPG","width":960,"height":845}}},
     {"wiki":"정철원","born":"1999-03-27","height":192,"weight":95,"throws":"우","bats":"우","positions":["투수"],"nationality":"대한민국","proYear":2018,"draft":"2018년 2차 2라운드 20순위(두산 베어스)","career":["두산 베어스 (2018년 ~ 2024년)","롯데 자이언츠 (2025년 ~ 2026년)","키움 히어로즈 (2027년 ~ 현재)"],"titles":["2022년 KBO 신인왕"]},
+    {"wiki":"함덕주","born":"1995-01-13","height":181,"weight":78,"throws":"좌","bats":"좌","positions":["투수"],"nationality":"대한민국","proYear":2013,"draft":"2013년 5라운드 43순위(두산 베어스)","career":["두산 베어스 (2013년 ~ 2021년)","LG 트윈스 (2021년 ~ 2026년)","키움 히어로즈 (2027년 ~ 현재)"],"titles":[],"photo":{"file":"2017 10 03 두산베어스 팬 감사 단상인사 함덕주 (1).jpg","caption":"2017년 두산 베어스 시절","thumb":"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/2017_10_03_%EB%91%90%EC%82%B0%EB%B2%A0%EC%96%B4%EC%8A%A4_%ED%8C%AC_%EA%B0%90%EC%82%AC_%EB%8B%A8%EC%83%81%EC%9D%B8%EC%82%AC_%ED%95%A8%EB%8D%95%EC%A3%BC_%281%29.jpg/330px-2017_10_03_%EB%91%90%EC%82%B0%EB%B2%A0%EC%96%B4%EC%8A%A4_%ED%8C%AC_%EA%B0%90%EC%82%AC_%EB%8B%A8%EC%83%81%EC%9D%B8%EC%82%AC_%ED%95%A8%EB%8D%95%EC%A3%BC_%281%29.jpg","width":330,"height":462,"page":"https://commons.wikimedia.org/wiki/File:2017_10_03_%EB%91%90%EC%82%B0%EB%B2%A0%EC%96%B4%EC%8A%A4_%ED%8C%AC_%EA%B0%90%EC%82%AC_%EB%8B%A8%EC%83%81%EC%9D%B8%EC%82%AC_%ED%95%A8%EB%8D%95%EC%A3%BC_(1).jpg","author":"WiiWii","license":"CC BY 4.0","licenseUrl":"https://creativecommons.org/licenses/by/4.0","large":{"url":"https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/2017_10_03_%EB%91%90%EC%82%B0%EB%B2%A0%EC%96%B4%EC%8A%A4_%ED%8C%AC_%EA%B0%90%EC%82%AC_%EB%8B%A8%EC%83%81%EC%9D%B8%EC%82%AC_%ED%95%A8%EB%8D%95%EC%A3%BC_%281%29.jpg/960px-2017_10_03_%EB%91%90%EC%82%B0%EB%B2%A0%EC%96%B4%EC%8A%A4_%ED%8C%AC_%EA%B0%90%EC%82%AC_%EB%8B%A8%EC%83%81%EC%9D%B8%EC%82%AC_%ED%95%A8%EB%8D%95%EC%A3%BC_%281%29.jpg","width":960,"height":1344}}},
     {"wiki":"김건희 (야구 선수)","born":"2004-11-07","height":185,"weight":96,"throws":"우","bats":"우","positions":["포수"],"nationality":"대한민국","proYear":2023,"draft":"2023년 1라운드 6순위(키움 히어로즈)","career":["키움 히어로즈 (2023년~현재)"],"titles":[]},
     {"wiki":"김재현 (1993년)","born":"1993-03-18","height":178,"weight":90,"throws":"우","bats":"우","positions":["포수"],"nationality":"대한민국","proYear":2012,"draft":"2012년 8라운드 76순위(넥센 히어로즈)","career":["넥센 히어로즈 (2012년 ~ 2018년)","상무 야구단 (2019년 ~ 2020년)","키움 히어로즈 (2019년 ~ 현재)"],"titles":[],"photo":{"file":"Nexen Heroes Kim Jae-Hyun 20180802.jpg","caption":"2018년 넥센 히어로즈 시절","thumb":"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Nexen_Heroes_Kim_Jae-Hyun_20180802.jpg/330px-Nexen_Heroes_Kim_Jae-Hyun_20180802.jpg","width":330,"height":277,"page":"https://commons.wikimedia.org/wiki/File:Nexen_Heroes_Kim_Jae-Hyun_20180802.jpg","author":"Trainholic","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","large":{"url":"https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Nexen_Heroes_Kim_Jae-Hyun_20180802.jpg/960px-Nexen_Heroes_Kim_Jae-Hyun_20180802.jpg","width":960,"height":805}}},
     {"wiki":"김시앙","born":"2001-10-31","height":177,"weight":79,"throws":"우","bats":"우","positions":["포수"],"nationality":"대한민국","proYear":2021,"draft":"2021년 2차 5라운드 49순위(키움 히어로즈)","career":["키움 히어로즈 (2021년 ~ 현재)","질롱 코리아 (2022년)","상무 야구단 (2024년 ~ 2026년)"],"titles":[]},
