@@ -2,7 +2,7 @@
    명단·프로필은 한국어 위키백과(CC BY-SA 4.0). 경기와 관계없는 신상(출신지·연봉·가족)은 담지 않는다. */
 window.BaseballPlayers = {
   "version": 1,
-  "generatedAt": "2026-12-20T14:40:06.420Z",
+  "generatedAt": "2026-12-21T17:56:57.808Z",
   "rosters": {
     "kia": {
       "asOf": "2026-12-20T02:04:27Z",
@@ -120,7 +120,7 @@ window.BaseballPlayers = {
       ]
     },
     "kt": {
-      "asOf": "2026-12-17T14:31:56Z",
+      "asOf": "2026-12-21T05:12:45Z",
       "source": {"name":"위키백과(한국어) 「틀:KT 위즈 명단」","url":"https://ko.wikipedia.org/wiki/%ED%8B%80%3AKT_%EC%9C%84%EC%A6%88_%EB%AA%85%EB%8B%A8","license":"CC BY-SA 4.0"},
       "manager": {"number":71,"name":"이강철","wiki":"이강철 (야구인)"},
       "coaches": [
@@ -169,6 +169,7 @@ window.BaseballPlayers = {
         {"id":"kt-16kxtoq","number":107,"name":"윤상인","wiki":"윤상인","pos":"P","note":"","dev":true},
         {"id":"kt-16vpiik","number":113,"name":"김휘연","wiki":"김휘연 (야구 선수)","pos":"P","note":"","dev":true},
         {"id":"kt-6qxbm9","number":119,"name":"정진호","wiki":"정진호 (2004년)","pos":"P","note":"","dev":true},
+        {"id":"kt-joqi0t","number":null,"name":"박성웅","wiki":"박성웅 (야구 선수)","pos":"P","note":""},
         {"id":"kt-ghpejh","number":null,"name":"소프","wiki":"루이스 소프","pos":"P","note":""},
         {"id":"kt-bim2o9","number":22,"name":"장성우","wiki":"장성우","pos":"C","note":"주장"},
         {"id":"kt-1ho5t3c","number":42,"name":"조대현","wiki":"조대현 (야구 선수)","pos":"C","note":""},
@@ -178,6 +179,7 @@ window.BaseballPlayers = {
         {"id":"kt-3t99ol","number":103,"name":"이정환","wiki":"이정환 (2006년)","pos":"C","note":"","dev":true},
         {"id":"kt-1oaivy4","number":110,"name":"이준희","wiki":"이준희 (야구 선수)","pos":"C","note":"","dev":true},
         {"id":"kt-1gqlj28","number":114,"name":"김유빈","wiki":"김유빈 (2007년 1월)","pos":"C","note":"","dev":true},
+        {"id":"kt-9u8jxw","number":null,"name":"김기연","wiki":"김기연 (야구 선수)","pos":"C","note":""},
         {"id":"kt-1tpdshn","number":4,"name":"오윤석","wiki":"오윤석 (야구 선수)","pos":"IF","note":""},
         {"id":"kt-4i8vxo","number":5,"name":"강민성","wiki":"강민성 (1999년)","pos":"IF","note":""},
         {"id":"kt-6az6it","number":6,"name":"이강민","wiki":"이강민 (야구 선수)","pos":"IF","note":""},
@@ -197,7 +199,6 @@ window.BaseballPlayers = {
         {"id":"kt-nvlbn8","number":8,"name":"안치영","wiki":"안치영","pos":"OF","note":""},
         {"id":"kt-fglmq1","number":10,"name":"김현수","wiki":"김현수 (1988년생 야구 선수)","pos":"OF","note":""},
         {"id":"kt-v5g1f3","number":23,"name":"안현민","wiki":"안현민","pos":"OF","note":""},
-        {"id":"kt-1bvgnd6","number":27,"name":"배정대","wiki":"배정대","pos":"OF","note":""},
         {"id":"kt-yfnxip","number":31,"name":"최성민","wiki":"최성민 (2002년)","pos":"OF","note":""},
         {"id":"kt-1dhdhe2","number":33,"name":"이정훈","wiki":"이정훈 (1994년)","pos":"OF","note":""},
         {"id":"kt-1srhhsh","number":34,"name":"힐리어드","wiki":"샘 힐리어드","pos":"OF","note":""},
@@ -209,7 +210,8 @@ window.BaseballPlayers = {
         {"id":"kt-1xyo5k3","number":67,"name":"유준규","wiki":"유준규","pos":"OF","note":""},
         {"id":"kt-19g6ka5","number":108,"name":"정영웅","wiki":"정영웅 (야구 선수)","pos":"OF","note":"","dev":true},
         {"id":"kt-2ug98e","number":109,"name":"김경환","wiki":"김경환 (2007년)","pos":"OF","note":"","dev":true},
-        {"id":"kt-73elto","number":118,"name":"황의준","wiki":"황의준","pos":"OF","note":"","dev":true}
+        {"id":"kt-73elto","number":118,"name":"황의준","wiki":"황의준","pos":"OF","note":"","dev":true},
+        {"id":"kt-rmr6pf","number":null,"name":"천현재","wiki":"천현재","pos":"OF","note":""}
       ],
       "military": [
         {"name":"강건","wiki":"강건 (야구 선수)"},
@@ -229,7 +231,7 @@ window.BaseballPlayers = {
       ]
     },
     "lg": {
-      "asOf": "2026-12-18T05:25:54Z",
+      "asOf": "2026-12-21T05:39:16Z",
       "source": {"name":"위키백과(한국어) 「틀:LG 트윈스 명단」","url":"https://ko.wikipedia.org/wiki/%ED%8B%80%3ALG_%ED%8A%B8%EC%9C%88%EC%8A%A4_%EB%AA%85%EB%8B%A8","license":"CC BY-SA 4.0"},
       "manager": {"number":85,"name":"염경엽","wiki":"염경엽"},
       "coaches": [
@@ -298,7 +300,6 @@ window.BaseballPlayers = {
         {"id":"lg-168xszr","number":129,"name":"허준혁","wiki":"허준혁 (1999년)","pos":"P","note":"","dev":true},
         {"id":"lg-z4qrty","number":null,"name":"트리스탄","wiki":"트리스탄 벡","pos":"P","note":""},
         {"id":"lg-pl6yxg","number":null,"name":"정지헌","wiki":"정지헌","pos":"P","note":""},
-        {"id":"lg-kg0pmp","number":27,"name":"박동원","wiki":"박동원","pos":"C","note":""},
         {"id":"lg-1un9r21","number":44,"name":"김성우","wiki":"김성우 (야구 선수)","pos":"C","note":""},
         {"id":"lg-14l3ma6","number":46,"name":"전경원","wiki":"전경원","pos":"C","note":""},
         {"id":"lg-c0wunk","number":63,"name":"이주헌","wiki":"이주헌 (야구 선수)","pos":"C","note":""},
@@ -606,7 +607,7 @@ window.BaseballPlayers = {
       ]
     },
     "doosan": {
-      "asOf": "2026-12-06T03:01:59Z",
+      "asOf": "2026-12-21T05:39:54Z",
       "source": {"name":"위키백과(한국어) 「틀:두산 베어스 명단」","url":"https://ko.wikipedia.org/wiki/%ED%8B%80%3A%EB%91%90%EC%82%B0_%EB%B2%A0%EC%96%B4%EC%8A%A4_%EB%AA%85%EB%8B%A8","license":"CC BY-SA 4.0"},
       "manager": {"number":70,"name":"김원형","wiki":"김원형"},
       "coaches": [
@@ -660,13 +661,13 @@ window.BaseballPlayers = {
         {"id":"doosan-92v8to","number":120,"name":"안치호","wiki":"안치호 (야구 선수)","pos":"P","note":"","dev":true},
         {"id":"doosan-16lyxg8","number":122,"name":"안민겸","wiki":"안민겸 (야구 선수)","pos":"P","note":"","dev":true},
         {"id":"doosan-oh4q4z","number":null,"name":"수아레즈","wiki":"호세 수아레즈","pos":"P","note":""},
-        {"id":"doosan-9u8jxw","number":22,"name":"김기연","wiki":"김기연 (야구 선수)","pos":"C","note":""},
         {"id":"doosan-rkrumc","number":25,"name":"양의지","wiki":"양의지","pos":"C","note":"주장"},
         {"id":"doosan-1ds14jz","number":26,"name":"박민준","wiki":"박민준 (야구 선수)","pos":"C","note":""},
         {"id":"doosan-1foseww","number":27,"name":"윤준호","wiki":"윤준호 (야구 선수)","pos":"C","note":""},
         {"id":"doosan-17xvbuc","number":44,"name":"장규빈","wiki":"장규빈","pos":"C","note":""},
         {"id":"doosan-ra1hej","number":67,"name":"류현준","wiki":"류현준","pos":"C","note":""},
         {"id":"doosan-126u4y1","number":121,"name":"이희성","wiki":"이희성 (2004년)","pos":"C","note":"","dev":true},
+        {"id":"doosan-kg0pmp","number":null,"name":"박동원","wiki":"박동원","pos":"C","note":""},
         {"id":"doosan-1jccuti","number":3,"name":"임종성","wiki":"임종성 (야구 선수)","pos":"IF","note":""},
         {"id":"doosan-17qeoa2","number":5,"name":"박성재","wiki":"박성재 (야구 선수)","pos":"IF","note":""},
         {"id":"doosan-14vis6q","number":6,"name":"오명진","wiki":"오명진","pos":"IF","note":""},
@@ -692,13 +693,13 @@ window.BaseballPlayers = {
         {"id":"doosan-nsfmyw","number":33,"name":"김인태","wiki":"김인태 (야구 선수)","pos":"OF","note":""},
         {"id":"doosan-1ie5ujq","number":34,"name":"홍성호","wiki":"홍성호 (야구 선수)","pos":"OF","note":""},
         {"id":"doosan-ml4u6s","number":51,"name":"조수행","wiki":"조수행","pos":"OF","note":""},
-        {"id":"doosan-rmr6pf","number":58,"name":"천현재","wiki":"천현재","pos":"OF","note":""},
         {"id":"doosan-vbh1xg","number":66,"name":"김주오","wiki":"김주오 (야구 선수)","pos":"OF","note":""},
         {"id":"doosan-12qetey","number":102,"name":"김문수","wiki":"김문수 (2004년)","pos":"OF","note":"","dev":true},
         {"id":"doosan-q3trin","number":110,"name":"손율기","wiki":"손율기","pos":"OF","note":"","dev":true},
         {"id":"doosan-rj7whm","number":111,"name":"주양준","wiki":"주양준","pos":"OF","note":"","dev":true},
         {"id":"doosan-1lthrmk","number":114,"name":"엄지민","wiki":"엄지민 (야구 선수)","pos":"OF","note":"","dev":true},
-        {"id":"doosan-5pt7cw","number":124,"name":"강태완","wiki":"강태완","pos":"OF","note":"","dev":true}
+        {"id":"doosan-5pt7cw","number":124,"name":"강태완","wiki":"강태완","pos":"OF","note":"","dev":true},
+        {"id":"doosan-1bvgnd6","number":null,"name":"배정대","wiki":"배정대","pos":"OF","note":""}
       ],
       "military": [
         {"name":"김성재","wiki":"김성재 (2006년)"},
@@ -1286,12 +1287,14 @@ window.BaseballPlayers = {
     {"wiki":"원상현 (야구 선수)","born":"2004-10-16","height":185,"weight":88,"throws":"우","bats":"우","positions":["투수"],"nationality":"대한민국","proYear":2024,"draft":"2024년 1라운드 7순위(kt wiz)","career":["kt wiz (2024년 ~ 현재)"],"titles":[]},
     {"wiki":"이원재 (2003년)","born":"2003-05-07","height":187,"weight":98,"throws":"좌","bats":"좌","positions":["투수"],"nationality":"대한민국","proYear":2022,"draft":"2022년 2차 2라운드 19순위(두산 베어스)","career":["두산 베어스 (2022년 ~ 2025년)","상무 야구단 (2024년 ~ 2025년)","kt wiz (2026년 ~ 현재)"],"titles":[]},
     {"wiki":"박지훈 (2007년)","born":"2007-01-19","height":188,"weight":90,"throws":"우","bats":"우","positions":["투수"],"nationality":"대한민국","proYear":2026,"draft":"2026년 1라운드 6순위(kt wiz)","career":["kt wiz (2026년 ~ 현재)"],"titles":[]},
+    {"wiki":"박성웅 (야구 선수)","born":"1999-08-20","height":178,"weight":109,"throws":"좌","bats":"좌","positions":["투수"],"nationality":"대한민국","proYear":2018,"draft":"2018년 2차 2라운드 14순(한화 이글스)","career":["한화 이글스 (2018년 ~ 2025년)","질롱 코리아 (2019년 ~ 2020년)","울산 웨일즈 (2026년)","kt wiz (2027년 ~ 현재)"],"titles":[]},
     {"wiki":"루이스 소프","born":"1995-11-23","height":185,"weight":98,"throws":"좌","bats":"우","positions":["투수"],"nationality":"오스트레일리아","proYear":2012,"draft":"2012년 국제 아마추어 자유계약 / (미네소타 트윈스)","career":["미네소타 트윈스 (2019년 ~ 2021년)","kt wiz (2027년 ~ 현재)"],"titles":[],"photo":{"file":"Lewis Thorpe (51276069829) (cropped).jpg","caption":null,"thumb":"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Lewis_Thorpe_%2851276069829%29_%28cropped%29.jpg/330px-Lewis_Thorpe_%2851276069829%29_%28cropped%29.jpg","width":330,"height":528,"page":"https://commons.wikimedia.org/wiki/File:Lewis_Thorpe_(51276069829)_(cropped).jpg","author":"Jeffrey Hyde","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0","large":{"url":"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Lewis_Thorpe_%2851276069829%29_%28cropped%29.jpg/960px-Lewis_Thorpe_%2851276069829%29_%28cropped%29.jpg","width":960,"height":1537}}},
     {"wiki":"장성우","born":"1990-01-17","height":187,"weight":100,"throws":"우","bats":"우","positions":["포수","1루수"],"nationality":"대한민국","proYear":2008,"draft":"2008년 1차 지명(롯데 자이언츠)","career":["롯데 자이언츠 (2008년 ~ 2015년)","경찰 야구단 (2012년 ~ 2013년)","kt wiz (2015년 ~ 현재)"],"titles":[]},
     {"wiki":"조대현 (야구 선수)","born":"1999-08-06","height":183,"weight":81,"throws":"우","bats":"우","positions":["포수"],"nationality":"대한민국","proYear":2018,"draft":"2018년 2차 10라운드 91순위(kt wiz)","career":["kt wiz (2018년 ~ 현재)"],"titles":[]},
     {"wiki":"김민석 (2005년)","born":"2005-07-22","height":181,"weight":93,"throws":"우","bats":"우","positions":["포수"],"nationality":"대한민국","proYear":2024,"draft":"2024년 10라운드 97순위(kt wiz)","career":["kt wiz (2026년 ~ 현재)"],"titles":[]},
     {"wiki":"한승택","born":"1994-06-21","height":174,"weight":83,"throws":"우","bats":"우","positions":["포수"],"nationality":"대한민국","proYear":2013,"draft":"2013년 3라운드 23순위(한화 이글스)","career":["한화 이글스 (2013년)","KIA 타이거즈 (2014년 ~ 2025년)","경찰 야구단 (2014년 ~ 2015년)","kt wiz (2026년 ~ 현재)"],"titles":[]},
     {"wiki":"강현우 (야구 선수)","born":"2001-04-13","height":180,"weight":90,"throws":"우","bats":"우","positions":["포수"],"nationality":"대한민국","proYear":2020,"draft":"2020년 2차 1라운드 2순위(kt wiz)","career":["kt wiz (2020년 ~ 현재)"],"titles":[]},
+    {"wiki":"김기연 (야구 선수)","born":"1997-09-07","height":178,"weight":106,"throws":"우","bats":"우","positions":["포수"],"nationality":"대한민국","proYear":2016,"draft":"2016년 2차 4라운드 34순위(LG 트윈스)","career":["LG 트윈스 (2016년 ~ 2023년)","질롱 코리아 (2022년 ~ 2023년)","두산 베어스 (2024년 ~ 2026년)","kt wiz (2027년 ~ 현재)"],"titles":[]},
     {"wiki":"오윤석 (야구 선수)","born":"1992-02-24","height":180,"weight":87,"throws":"우","bats":"우","positions":["유틸리티 내야수"],"nationality":"대한민국","proYear":2014,"draft":"육성선수 입단(롯데 자이언츠)","career":["롯데 자이언츠 (2014년 ~ 2021년)","상무 야구단 (2016년 ~ 2017년)","kt wiz (2021년 ~ 현재)"],"titles":[]},
     {"wiki":"강민성 (1999년)","born":"1999-12-08","height":180,"weight":85,"throws":"우","bats":"우","positions":["3루수"],"nationality":"대한민국","proYear":2019,"draft":"2019년 2차 6라운드 51순위(kt wiz)","career":["kt wiz (2019년 ~ 현재)"],"titles":[]},
     {"wiki":"이강민 (야구 선수)","born":"2007-01-27","height":181,"weight":82,"throws":"우","bats":"우","positions":["유격수"],"nationality":"대한민국","proYear":2026,"draft":"2026년 2라운드 16순위(kt wiz)","career":["kt wiz (2026년 ~ 현재)"],"titles":[]},
@@ -1307,7 +1310,6 @@ window.BaseballPlayers = {
     {"wiki":"안치영","born":"1998-05-29","height":176,"weight":72,"throws":"우","bats":"좌","positions":["3루수","2루수","우익수","좌익수","중견수"],"nationality":"대한민국","proYear":2017,"draft":"2017년 2차 6라운드 51순위(kt wiz)","career":["kt wiz (2017년 ~ 현재)"],"titles":[]},
     {"wiki":"김현수 (1988년생 야구 선수)","born":"1988-01-12","height":188,"weight":105,"throws":"우","bats":"좌","positions":["좌익수","중견수","우익수"],"nationality":"대한민국","proYear":2006,"draft":"육상선수 입단(두산 베어스)","career":["두산 베어스 (2006년 ~ 2015년)","볼티모어 오리올스 (2016년 ~ 2017년)","필라델피아 필리스 (2017년)","LG 트윈스 (2018년 ~ 2025년)","kt wiz (2026년 ~ 현재)"],"titles":["2008년 ~ 2010년, 2015년, 2020년 KBO 골든글러브 외야수 부문","2008년 KBO 타격왕, 출루율왕","2008년 ~ 2009년 KBO 최다 안타왕","2015년 WBSC 프리미어 12 MVP","2018년 KBO 타격왕"],"photo":{"file":"kim Hyun-Soo (cropped).jpg","caption":"볼티모어 오리올스 시절","thumb":"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Kim_Hyun-Soo_%28cropped%29.jpg/330px-Kim_Hyun-Soo_%28cropped%29.jpg","width":330,"height":858,"page":"https://commons.wikimedia.org/wiki/File:Kim_Hyun-Soo_(cropped).jpg","author":"https://www.flickr.com/people/keithallison/","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0","large":{"url":"https://upload.wikimedia.org/wikipedia/commons/e/e7/Kim_Hyun-Soo_%28cropped%29.jpg","width":960,"height":2495}}},
     {"wiki":"안현민","born":"2003-08-22","height":183,"weight":90,"throws":"우","bats":"우","positions":["외야수","포수"],"nationality":"대한민국","proYear":2022,"draft":"2022년 2차 4라운드 38순위(kt wiz)","career":["kt wiz (2022년 ~ 현재)"],"titles":[],"photo":{"file":"安賢民 アジアプロ野球チャンピオンシップ 2026-11-12.jpg","caption":null,"thumb":"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/%E5%AE%89%E8%B3%A2%E6%B0%91_%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83%E3%83%81%E3%83%A3%E3%83%B3%E3%83%94%E3%82%AA%E3%83%B3%E3%82%B7%E3%83%83%E3%83%97_2026-11-12.jpg/330px-%E5%AE%89%E8%B3%A2%E6%B0%91_%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83%E3%83%81%E3%83%A3%E3%83%B3%E3%83%94%E3%82%AA%E3%83%B3%E3%82%B7%E3%83%83%E3%83%97_2026-11-12.jpg","width":330,"height":495,"page":"https://commons.wikimedia.org/wiki/File:%E5%AE%89%E8%B3%A2%E6%B0%91_%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83%E3%83%81%E3%83%A3%E3%83%B3%E3%83%94%E3%82%AA%E3%83%B3%E3%82%B7%E3%83%83%E3%83%97_2026-11-12.jpg","author":"AT@wiki","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","large":{"url":"https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/%E5%AE%89%E8%B3%A2%E6%B0%91_%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83%E3%83%81%E3%83%A3%E3%83%B3%E3%83%94%E3%82%AA%E3%83%B3%E3%82%B7%E3%83%83%E3%83%97_2026-11-12.jpg/960px-%E5%AE%89%E8%B3%A2%E6%B0%91_%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83%E3%83%81%E3%83%A3%E3%83%B3%E3%83%94%E3%82%AA%E3%83%B3%E3%82%B7%E3%83%83%E3%83%97_2026-11-12.jpg","width":960,"height":1440}}},
-    {"wiki":"배정대","born":"1995-06-12","height":185,"weight":80,"throws":"우","bats":"우","positions":["중견수","좌익수","우익수"],"nationality":"대한민국","proYear":2014,"draft":"2014년 2차 1라운드 3순위(LG 트윈스)","career":["LG 트윈스 (2014년)","kt wiz (2015년 ~ 현재)","경찰 야구단 (2017년 ~ 2018년)"],"titles":[]},
     {"wiki":"최성민 (2002년)","born":"2002-07-05","height":179,"weight":84,"throws":"좌","bats":"좌","positions":["외야수"],"nationality":null,"proYear":2021,"draft":"2021년 6라운드 55순위(kt wiz)","career":["kt wiz (2021년 ~ 현재)"],"titles":[]},
     {"wiki":"이정훈 (1994년)","born":"1994-12-07","height":185,"weight":90,"throws":"우","bats":"좌","positions":["1루수"],"nationality":"대한민국","proYear":2017,"draft":"2017년 2차 10라운드 94순위(KIA 타이거즈)","career":["KIA 타이거즈 (2017년 ~ 2022년)","상무 야구단 (2018년 ~ 2019년)","롯데 자이언츠 (2023년 ~ 2025년)","kt wiz (2025년 ~ 현재)"],"titles":[]},
     {"wiki":"샘 힐리어드","born":"1994-02-21","height":196,"weight":107,"throws":"좌","bats":"좌","positions":["외야수"],"nationality":"미국","proYear":2015,"draft":"15라운드 437순위 / (콜로라도 로키스)","career":["콜로라도 로키스 (2019년 ~ 2022년, 2024년 ~ 2025년)","애틀랜타 브레이브스 (2023년)","kt wiz (2026년 ~ 현재)"],"titles":[],"photo":{"file":"Sam Hilliard (48915675438) (cropped).jpg","caption":null,"thumb":"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Sam_Hilliard_%2848915675438%29_%28cropped%29.jpg/330px-Sam_Hilliard_%2848915675438%29_%28cropped%29.jpg","width":330,"height":418,"page":"https://commons.wikimedia.org/wiki/File:Sam_Hilliard_(48915675438)_(cropped).jpg","author":"Jennifer Linnea on Flickr","license":"CC BY 2.0","licenseUrl":"https://creativecommons.org/licenses/by/2.0","large":{"url":"https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Sam_Hilliard_%2848915675438%29_%28cropped%29.jpg/960px-Sam_Hilliard_%2848915675438%29_%28cropped%29.jpg","width":960,"height":1216}}},
@@ -1316,6 +1318,7 @@ window.BaseballPlayers = {
     {"wiki":"정준영 (야구 선수)","born":"2004-01-26","height":173,"weight":73,"throws":"좌","bats":"좌","positions":["중견수","좌익수","우익수"],"nationality":"대한민국","proYear":2023,"draft":"2023년 2라운드 20순위(kt wiz)","career":["kt wiz (2023년 ~ 현재)","상무 야구단 (2024년 ~ 2026년)"],"titles":[]},
     {"wiki":"이재원 (2007년)","born":"2007-04-27","height":180,"weight":80,"throws":"우","bats":"좌","positions":["외야수"],"nationality":"대한민국","proYear":2026,"draft":"2026년 6라운드 56순위(kt wiz)","career":["kt wiz (2026년 ~ 현재)"],"titles":[]},
     {"wiki":"유준규","born":"2002-08-16","height":179,"weight":81,"throws":"우","bats":"좌","positions":["좌익수","중견수","우익수"],"nationality":"대한민국","proYear":2021,"draft":"2021년 2차 3라운드 25순위(kt wiz)","career":["kt wiz (2021년 ~ 현재)"],"titles":[]},
+    {"wiki":"천현재","born":"1999-07-05","height":183,"weight":95,"throws":"우","bats":"좌","positions":["외야수"],"nationality":"대한민국","proYear":2022,"draft":"육성선수 입단(두산 베어스)","career":["두산 베어스 (2025년 ~ 2026년)","kt wiz (2027년 ~ 현재)"],"titles":[]},
     {"wiki":"이강철 (야구인)","born":"1966-05-24","height":180,"weight":78,"throws":"우","bats":"우","positions":["투수"],"nationality":"대한민국","proYear":1989,"draft":"1989년 1차 지명(해태 타이거즈)","career":["해태 타이거즈 (1989년 ~ 1999년)","삼성 라이온즈 (2000년 ~ 2001년)","KIA 타이거즈 (2001년 ~ 2005년)","KIA 타이거즈 2군 투수코치 (2005년)","KIA 타이거즈 투수코치 (2007년 ~ 2012년)","넥센 히어로즈 수석코치 (2012년 ~ 2016년)","대한민국 야구 국가대표팀 투수코치 (2017년 ~ 2018년)","두산 베어스 수석/메인투수코치 (2018년)","두산 베어스 2군 감독 (2017년)","kt 위즈 감독 (2019년 ~ 현재)"],"titles":["1989년 KBO 최다 선발승","1992년 KBO 탈삼진왕, 최다 선발승","1996년 KBO 한국시리즈 MVP"]},
     {"wiki":"김유영 (야구 선수)","born":"1994-05-02","height":180,"weight":83,"throws":"좌","bats":"좌","positions":["투수"],"nationality":"대한민국","proYear":2014,"draft":"2014년 1차 지명(롯데 자이언츠)","career":["롯데 자이언츠 (2014년 ~ 2022년)","상무 야구단 (2018년 ~ 2019년)","LG 트윈스 (2023년 ~ 현재)"],"titles":[]},
     {"wiki":"임찬규","born":"1992-11-20","height":185,"weight":80,"throws":"우","bats":"우","positions":["투수"],"nationality":"대한민국","proYear":2011,"draft":"2011년 1라운드 2순위(LG 트윈스)","career":["LG 트윈스 (2011년~현재)","경찰 야구단 (2014년~2015년)"],"titles":["2010년 조아제약 프로야구대상 '헤포스상'","2011년 조아제약 프로야구대상 '신인상'"]},
@@ -1353,7 +1356,6 @@ window.BaseballPlayers = {
     {"wiki":"허준혁 (1999년)","born":"1999-07-02","height":180,"weight":85,"throws":"우","bats":"우","positions":["투수"],"nationality":"대한민국","proYear":2022,"draft":"2022년 2차 5라운드 47순위(LG 트윈스)","career":["LG 트윈스 (2022년 ~ 현재)","상무 야구단 (2023년 ~ 2024년)"],"titles":[]},
     {"wiki":"트리스탄 벡","born":"1996-06-24","height":193,"weight":91,"throws":"우","bats":"우","positions":["투수"],"nationality":"미국","proYear":2018,"draft":"4라운드 112순위 / (애틀랜타 브레이브스)","career":["샌프란시스코 자이언츠 (2023년 ~ 2026년)","LG 트윈스 (2027년 ~ 현재)"],"titles":[]},
     {"wiki":"정지헌","born":"2003-01-01","height":180,"weight":85,"throws":"우","bats":"우","positions":["투수"],"nationality":"대한민국","proYear":2024,"draft":"2024년 6라운드(LG 트윈스)","career":["LG 트윈스 (2024년 ~ 현재)","상무 야구단 (2025년 ~ 2026년)"],"titles":[]},
-    {"wiki":"박동원","born":"1990-04-07","height":178,"weight":92,"throws":"우","bats":"우","positions":["포수"],"nationality":"대한민국","proYear":2009,"draft":"2009년 2차 3라운드 19순위(히어로즈)","career":["넥센 히어로즈 (2009년~2018년)","상무 야구단 (2011년~2012년)","키움 히어로즈 (2019년~2022년)","KIA 타이거즈 (2022년)","LG 트윈스(2023년~현재)"],"titles":[],"photo":{"file":"Park Dong-Won.png","caption":"박동원(2022년)","thumb":"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Park_Dong-Won.png/330px-Park_Dong-Won.png","width":330,"height":373,"page":"https://commons.wikimedia.org/wiki/File:Park_Dong-Won.png","author":"OSEN SPORTS","license":"CC BY 3.0","licenseUrl":"https://creativecommons.org/licenses/by/3.0","large":{"url":"https://upload.wikimedia.org/wikipedia/commons/2/2c/Park_Dong-Won.png","width":960,"height":1085}}},
     {"wiki":"김성우 (야구 선수)","born":"2003-11-15","height":180,"weight":85,"throws":"우","bats":"우","positions":["포수"],"nationality":"대한민국","proYear":2022,"draft":"2022년 7라운드 67순위(LG 트윈스)","career":["LG 트윈스 (2022년 ~ 현재)","상무 야구단 (2026년 ~ 현재)"],"titles":[]},
     {"wiki":"전경원","born":"1999-03-18","height":184,"weight":95,"throws":"우","bats":"우","positions":["포수"],"nationality":"대한민국","proYear":2018,"draft":"2018년 2차 5라운드 45순위(SK 와이번스)","career":["SK 와이번스 (2018년 ~ 2020년)","상무 야구단 (2020년 ~ 2021년)","SSG 랜더스 (2022년 ~ 2024년)","LG 트윈스 (2025년 ~ 현재)"],"titles":[]},
     {"wiki":"이주헌 (야구 선수)","born":"2003-03-04","height":185,"weight":92,"throws":"우","bats":"우","positions":["포수"],"nationality":"대한민국","proYear":2022,"draft":"2022년 3라운드 27순위(LG 트윈스)","career":["LG 트윈스 (2022년 ~ 현재)"],"titles":[]},
@@ -1542,12 +1544,12 @@ window.BaseballPlayers = {
     {"wiki":"김한중 (야구 선수)","born":"2004-11-03","height":183,"weight":86,"throws":"우","bats":"우","positions":["투수"],"nationality":"대한민국","proYear":2025,"draft":"육성선수 입단(두산 베어스)","career":["두산 베어스 (2025년 ~ 현재)"],"titles":[]},
     {"wiki":"최우인","born":"2002-08-09","height":191,"weight":91,"throws":"우","bats":"우","positions":["투수"],"nationality":null,"proYear":2021,"draft":"2021년 8라운드 71순위(롯데 자이언츠)","career":["롯데 자이언츠 (2021년 ~ 2024년)","두산 베어스 (2025년 ~ 현재)"],"titles":[]},
     {"wiki":"호세 수아레즈","born":"1998-01-03","height":178,"weight":102,"throws":"좌","bats":"좌","positions":["투수"],"nationality":"베네수엘라","proYear":2014,"draft":"2014년 국제 아마추어 자유계약 / (로스앤젤레스 에인절스)","career":["로스앤젤레스 에인절스 (2019년 ~ 2024년)","애틀랜타 브레이브스 (2025년 ~ 2026년)","시애틀 매리너스 (2026년)","애슬레틱스 (2026년)","두산 베어스 (2027년 ~ 현재)"],"titles":[]},
-    {"wiki":"김기연 (야구 선수)","born":"1997-09-07","height":178,"weight":106,"throws":"우","bats":"우","positions":["포수"],"nationality":"대한민국","proYear":2016,"draft":"2016년 2차 4라운드 34순위(LG 트윈스)","career":["LG 트윈스 (2016년 ~ 2023년)","질롱 코리아 (2022년 ~ 2023년)","두산 베어스 (2024년 ~ 현재)"],"titles":[]},
     {"wiki":"양의지","born":"1987-06-05","height":180,"weight":95,"throws":"우","bats":"우","positions":["포수"],"nationality":"대한민국","proYear":2006,"draft":"2006년 2차 8라운드 59순위(두산 베어스)","career":["두산 베어스 (2006년 ~ 2018년, 2023년 ~ 현재)","경찰 야구단 (2008년 ~ 2009년)","NC 다이노스 (2019년 ~ 2022년)"],"titles":["2010년 KBO 신인상","2014년~2016년, 2018년~2020년, 2022년~2023년 KBO 골든글러브 포수 부문","2016년, 2020년 KBO 한국시리즈 MVP","2019년 KBO 타격왕·출루율왕·장타율왕","2020년 KBO 올스타전 MVP","2021년 KBO 타점상·장타율왕·수비상, KBO 골든글러브 지명타자 부문"],"photo":{"file":"151208. 2015 KBO 골든 글러브 시상식.  62.jpg","caption":"2015년 KBO 골든글러브 시상식에서","thumb":"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/151208._2015_KBO_%EA%B3%A8%EB%93%A0_%EA%B8%80%EB%9F%AC%EB%B8%8C_%EC%8B%9C%EC%83%81%EC%8B%9D._62.jpg/330px-151208._2015_KBO_%EA%B3%A8%EB%93%A0_%EA%B8%80%EB%9F%AC%EB%B8%8C_%EC%8B%9C%EC%83%81%EC%8B%9D._62.jpg","width":330,"height":410,"page":"https://commons.wikimedia.org/wiki/File:151208._2015_KBO_%EA%B3%A8%EB%93%A0_%EA%B8%80%EB%9F%AC%EB%B8%8C_%EC%8B%9C%EC%83%81%EC%8B%9D._62.jpg","author":"MFDICE의 이것저것","license":"CC BY 4.0","licenseUrl":"https://creativecommons.org/licenses/by/4.0","large":{"url":"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/151208._2015_KBO_%EA%B3%A8%EB%93%A0_%EA%B8%80%EB%9F%AC%EB%B8%8C_%EC%8B%9C%EC%83%81%EC%8B%9D._62.jpg/960px-151208._2015_KBO_%EA%B3%A8%EB%93%A0_%EA%B8%80%EB%9F%AC%EB%B8%8C_%EC%8B%9C%EC%83%81%EC%8B%9D._62.jpg","width":960,"height":1193}}},
     {"wiki":"박민준 (야구 선수)","born":"2002-10-21","height":183,"weight":86,"throws":"우","bats":"우","positions":["포수"],"nationality":"대한민국","proYear":2023,"draft":"2023년 8라운드 79순위(두산 베어스)","career":["두산 베어스 (2023년 ~ 현재)"],"titles":[]},
     {"wiki":"윤준호 (야구 선수)","born":"2000-11-14","height":183,"weight":90,"throws":"우","bats":"우","positions":["포수"],"nationality":"대한민국","proYear":2023,"draft":"2023년 5라운드 49순위(두산 베어스)","career":["두산 베어스 (2023년 ~ 현재)","상무 야구단 (2024년 ~ 2025년)","WBSC U-23 야구 월드컵 국가대표 (2021년 ~ 2022년)"],"titles":[]},
     {"wiki":"장규빈","born":"2001-04-21","height":186,"weight":98,"throws":"우","bats":"우","positions":["포수"],"nationality":"대한민국","proYear":2020,"draft":"2020년 2차 1라운드 9순위(두산 베어스)","career":["두산 베어스 (2020년 ~ 현재)"],"titles":[]},
     {"wiki":"류현준","born":"2005-03-25","height":183,"weight":95,"throws":"우","bats":"우","positions":["포수"],"nationality":"대한민국","proYear":2024,"draft":"2024년 10라운드 92순위(두산 베어스)","career":["두산 베어스 (2024년 ~ 현재)","제5회 세계야구선수권대회 국가대표 (2024년)"],"titles":[],"photo":{"file":"Ryu Hyunjun 2025.jpg","caption":"2025년 6월 11일","thumb":"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Ryu_Hyunjun_2025.jpg/330px-Ryu_Hyunjun_2025.jpg","width":330,"height":440,"page":"https://commons.wikimedia.org/wiki/File:Ryu_Hyunjun_2025.jpg","author":"Seohae1999","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","large":{"url":"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Ryu_Hyunjun_2025.jpg/960px-Ryu_Hyunjun_2025.jpg","width":960,"height":1280}}},
+    {"wiki":"박동원","born":"1990-04-07","height":178,"weight":92,"throws":"우","bats":"우","positions":["포수"],"nationality":"대한민국","proYear":2009,"draft":"2009년 2차 3라운드 19순위(히어로즈)","career":["넥센 히어로즈 (2009년 ~ 2018년)","상무 야구단 (2011년 ~ 2012년)","키움 히어로즈 (2019년 ~ 2022년)","KIA 타이거즈 (2022년)","LG 트윈스 (2023년 ~ 2026년)","두산 베어스 (2027년 ~ 현재)"],"titles":[],"photo":{"file":"Park Dong-Won.png","caption":"박동원(2022년)","thumb":"https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Park_Dong-Won.png/330px-Park_Dong-Won.png","width":330,"height":373,"page":"https://commons.wikimedia.org/wiki/File:Park_Dong-Won.png","author":"OSEN SPORTS","license":"CC BY 3.0","licenseUrl":"https://creativecommons.org/licenses/by/3.0","large":{"url":"https://upload.wikimedia.org/wikipedia/commons/2/2c/Park_Dong-Won.png","width":960,"height":1085}}},
     {"wiki":"임종성 (야구 선수)","born":"2005-03-03","height":183,"weight":85,"throws":"우","bats":"우","positions":["내야수"],"nationality":"대한민국","proYear":2024,"draft":"2024년 3라운드 22순위(두산 베어스)","career":["두산 베어스 (2024년 ~ 현재)"],"titles":[]},
     {"wiki":"박성재 (야구 선수)","born":"2002-11-18","height":186,"weight":98,"throws":"우","bats":"우","positions":["내야수"],"nationality":"대한민국","proYear":2021,"draft":"2021년 2차 8라운드 80순위(두산 베어스)","career":["두산 베어스 (2021년 ~ 현재)"],"titles":[]},
     {"wiki":"오명진","born":"2001-09-04","height":179,"weight":79,"throws":"우","bats":"좌","positions":["2루수","유격수","3루수"],"nationality":"대한민국","proYear":2020,"draft":"2020년 2차 6라운드 59순위(두산 베어스)","career":["두산 베어스 (2020년 ~ 현재)"],"titles":[]},
@@ -1568,7 +1570,7 @@ window.BaseballPlayers = {
     {"wiki":"김인태 (야구 선수)","born":"1994-07-03","height":178,"weight":78,"throws":"좌","bats":"좌","positions":["좌익수","중견수","우익수"],"nationality":"대한민국","proYear":2013,"draft":"2013년 2차 1라운드 4순위(두산 베어스)","career":["두산 베어스 (2013년 ~ 현재)","경찰 야구단 (2014년 ~ 2015년)"],"titles":[]},
     {"wiki":"홍성호 (야구 선수)","born":"1997-07-15","height":187,"weight":98,"throws":"우","bats":"좌","positions":["좌익수","중견수","우익수"],"nationality":"대한민국","proYear":2016,"draft":"2016년 2차 4라운드 36순위(두산 베어스)","career":["두산 베어스 (2016년 ~ 현재)"],"titles":[]},
     {"wiki":"조수행","born":"1993-08-30","height":178,"weight":73,"throws":"우","bats":"좌","positions":["좌익수","중견수","우익수"],"nationality":"대한민국","proYear":2016,"draft":"2016년 2차 1라운드(두산 베어스)","career":["두산 베어스 (2016년~현재)","상무 야구단 (2019년~2020년)"],"titles":["2024년 KBO 도루상"],"photo":{"file":"2016 10 04 단상인사 2 조수행1.jpg","caption":"2016년의 모습","thumb":"https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/2016_10_04_%EB%8B%A8%EC%83%81%EC%9D%B8%EC%82%AC_2_%EC%A1%B0%EC%88%98%ED%96%891.jpg/330px-2016_10_04_%EB%8B%A8%EC%83%81%EC%9D%B8%EC%82%AC_2_%EC%A1%B0%EC%88%98%ED%96%891.jpg","width":330,"height":413,"page":"https://commons.wikimedia.org/wiki/File:2016_10_04_%EB%8B%A8%EC%83%81%EC%9D%B8%EC%82%AC_2_%EC%A1%B0%EC%88%98%ED%96%891.jpg","author":"WiiWii","license":"CC BY 4.0","licenseUrl":"https://creativecommons.org/licenses/by/4.0","large":{"url":"https://upload.wikimedia.org/wikipedia/commons/f/f9/2016_10_04_%EB%8B%A8%EC%83%81%EC%9D%B8%EC%82%AC_2_%EC%A1%B0%EC%88%98%ED%96%891.jpg","width":960,"height":1200}}},
-    {"wiki":"천현재","born":"1999-07-05","height":183,"weight":95,"throws":"우","bats":"좌","positions":["외야수"],"nationality":"대한민국","proYear":2022,"draft":"육성선수 입단(두산 베어스)","career":["두산 베어스 (2025년 ~ 현재)"],"titles":[]},
+    {"wiki":"배정대","born":"1995-06-12","height":185,"weight":80,"throws":"우","bats":"우","positions":["중견수","좌익수","우익수"],"nationality":"대한민국","proYear":2014,"draft":"2014년 2차 1라운드 3순위(LG 트윈스)","career":["LG 트윈스 (2014년)","kt wiz (2015년 ~ 2026년)","경찰 야구단 (2017년 ~ 2018년)","두산 베어스 (2027년 ~ 현재)"],"titles":[]},
     {"wiki":"김원형","born":"1972-07-05","height":177,"weight":75,"throws":"우","bats":"우","positions":["투수"],"nationality":"대한민국","proYear":1991,"draft":"1991년 고졸우선지명(쌍방울 레이더스)","career":["쌍방울 레이더스 (1991년 ~ 1999년)","SK 와이번스 (2000년 ~ 2011년)","SK 와이번스 루키군 투수코치 (2012년 ~ 2013년)","SK 와이번스 투수코치 (2014년 ~ 2016년)","롯데 자이언츠 투수/수석코치 (2017년 ~ 2018년)","롯데 자이언츠 수석코치 (2018년)","두산 베어스 투수코치 (2019년 ~ 2020년)","후쿠오카 소프트뱅크 호크스 연수코치 (2024년)","SSG 랜더스 감독 (2021년 ~ 2023년)","두산 베어스 감독 (2026년 ~ 현재)"],"titles":[]},
     {"wiki":"한현희","born":"1993-06-25","height":182,"weight":98,"throws":"우","bats":"우","positions":["투수"],"nationality":"대한민국","proYear":2012,"draft":"2012년 1라운드 2순위(넥센 히어로즈)","career":["넥센 히어로즈 (2012년 ~ 2018년)","키움 히어로즈 (2019년 ~ 2022년)","롯데 자이언츠 (2023년 ~ 현재)"],"titles":["2013년 ~ 2014년 KBO 홀드왕"],"photo":{"file":"Nexen Heroes Han Hyeon-Hui 2013.jpg","caption":"2013년 넥센 히어로즈 시절","thumb":"https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Nexen_Heroes_Han_Hyeon-Hui_2013.jpg/330px-Nexen_Heroes_Han_Hyeon-Hui_2013.jpg","width":330,"height":429,"page":"https://commons.wikimedia.org/wiki/File:Nexen_Heroes_Han_Hyeon-Hui_2013.jpg","author":"Trainholic","license":"CC BY-SA 3.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/3.0","large":{"url":"https://upload.wikimedia.org/wikipedia/commons/5/5b/Nexen_Heroes_Han_Hyeon-Hui_2013.jpg","width":960,"height":1247}}},
     {"wiki":"김태균 (2006년)","born":"2006-07-31","height":191,"weight":97,"throws":"우","bats":"우","positions":["투수"],"nationality":"대한민국","proYear":null,"draft":"2025년 10라운드 94순위(롯데 자이언츠)","career":["롯데 자이언츠 (2025년 ~ 현재)"],"titles":[]},
