@@ -2,10 +2,10 @@
    명단·프로필은 한국어 위키백과(CC BY-SA 4.0). 경기와 관계없는 신상(출신지·연봉·가족)은 담지 않는다. */
 window.BaseballPlayers = {
   "version": 1,
-  "generatedAt": "2026-12-21T17:56:57.808Z",
+  "generatedAt": "2026-12-22T15:02:28.771Z",
   "rosters": {
     "kia": {
-      "asOf": "2026-12-20T02:04:27Z",
+      "asOf": "2026-12-22T06:21:33Z",
       "source": {"name":"위키백과(한국어) 「틀:KIA 타이거즈 명단」","url":"https://ko.wikipedia.org/wiki/%ED%8B%80%3AKIA_%ED%83%80%EC%9D%B4%EA%B1%B0%EC%A6%88_%EB%AA%85%EB%8B%A8","license":"CC BY-SA 4.0"},
       "manager": {"number":71,"name":"이범호","wiki":"이범호"},
       "coaches": [
@@ -15,9 +15,11 @@ window.BaseballPlayers = {
         {"number":75,"name":"김연훈","wiki":"김연훈","role":"외야수비/주루"},
         {"number":76,"name":"김주찬","wiki":"김주찬","role":"타격"},
         {"number":78,"name":"최희섭","wiki":"최희섭","role":"잔류군"},
+        {"number":80,"name":"백용환","wiki":"백용환","role":"배터리"},
         {"number":84,"name":"김지용","wiki":"김지용 (야구인)","role":"불펜"},
         {"number":85,"name":"이동걸","wiki":"이동걸 (1983년)","role":"투수코치"},
-        {"number":89,"name":"조승범","wiki":"조승범","role":"타격보조"}
+        {"number":89,"name":"조승범","wiki":"조승범","role":"타격보조"},
+        {"number":98,"name":"소요기","wiki":"소요기 에이신","role":"필드 코디네이터"}
       ],
       "players": [
         {"id":"kia-1yxnwco","number":0,"name":"곽도규","wiki":"곽도규","pos":"P","note":""},
@@ -120,7 +122,7 @@ window.BaseballPlayers = {
       ]
     },
     "kt": {
-      "asOf": "2026-12-21T05:12:45Z",
+      "asOf": "2026-12-22T01:46:08Z",
       "source": {"name":"위키백과(한국어) 「틀:KT 위즈 명단」","url":"https://ko.wikipedia.org/wiki/%ED%8B%80%3AKT_%EC%9C%84%EC%A6%88_%EB%AA%85%EB%8B%A8","license":"CC BY-SA 4.0"},
       "manager": {"number":71,"name":"이강철","wiki":"이강철 (야구인)"},
       "coaches": [
@@ -169,6 +171,7 @@ window.BaseballPlayers = {
         {"id":"kt-16kxtoq","number":107,"name":"윤상인","wiki":"윤상인","pos":"P","note":"","dev":true},
         {"id":"kt-16vpiik","number":113,"name":"김휘연","wiki":"김휘연 (야구 선수)","pos":"P","note":"","dev":true},
         {"id":"kt-6qxbm9","number":119,"name":"정진호","wiki":"정진호 (2004년)","pos":"P","note":"","dev":true},
+        {"id":"kt-1dwg73z","number":null,"name":"로렌젠","wiki":"마이클 로렌젠","pos":"P","note":""},
         {"id":"kt-joqi0t","number":null,"name":"박성웅","wiki":"박성웅 (야구 선수)","pos":"P","note":""},
         {"id":"kt-ghpejh","number":null,"name":"소프","wiki":"루이스 소프","pos":"P","note":""},
         {"id":"kt-bim2o9","number":22,"name":"장성우","wiki":"장성우","pos":"C","note":"주장"},
@@ -1287,6 +1290,7 @@ window.BaseballPlayers = {
     {"wiki":"원상현 (야구 선수)","born":"2004-10-16","height":185,"weight":88,"throws":"우","bats":"우","positions":["투수"],"nationality":"대한민국","proYear":2024,"draft":"2024년 1라운드 7순위(kt wiz)","career":["kt wiz (2024년 ~ 현재)"],"titles":[]},
     {"wiki":"이원재 (2003년)","born":"2003-05-07","height":187,"weight":98,"throws":"좌","bats":"좌","positions":["투수"],"nationality":"대한민국","proYear":2022,"draft":"2022년 2차 2라운드 19순위(두산 베어스)","career":["두산 베어스 (2022년 ~ 2025년)","상무 야구단 (2024년 ~ 2025년)","kt wiz (2026년 ~ 현재)"],"titles":[]},
     {"wiki":"박지훈 (2007년)","born":"2007-01-19","height":188,"weight":90,"throws":"우","bats":"우","positions":["투수"],"nationality":"대한민국","proYear":2026,"draft":"2026년 1라운드 6순위(kt wiz)","career":["kt wiz (2026년 ~ 현재)"],"titles":[]},
+    {"wiki":"마이클 로렌젠","born":"1992-01-04","height":190,"weight":98,"throws":"우","bats":"우","positions":["투수"],"nationality":"미국","proYear":2013,"draft":"1라운드 38순위 / (신시내티 레즈)","career":["신시내티 레즈 (2015년 ~ 2021년)","로스앤젤레스 에인절스 (2022년)","디트로이트 타이거스 (2023년)","필라델피아 필리스 (2023년)","텍사스 레인저스 (2024년)","캔자스시티 로열스 (2024년 ~ 2025년)","콜로라도 로키스 (2026년)","토론토 블루제이스 (2026년)","kt wiz (2027년 ~ 현재)"],"titles":[]},
     {"wiki":"박성웅 (야구 선수)","born":"1999-08-20","height":178,"weight":109,"throws":"좌","bats":"좌","positions":["투수"],"nationality":"대한민국","proYear":2018,"draft":"2018년 2차 2라운드 14순(한화 이글스)","career":["한화 이글스 (2018년 ~ 2025년)","질롱 코리아 (2019년 ~ 2020년)","울산 웨일즈 (2026년)","kt wiz (2027년 ~ 현재)"],"titles":[]},
     {"wiki":"루이스 소프","born":"1995-11-23","height":185,"weight":98,"throws":"좌","bats":"우","positions":["투수"],"nationality":"오스트레일리아","proYear":2012,"draft":"2012년 국제 아마추어 자유계약 / (미네소타 트윈스)","career":["미네소타 트윈스 (2019년 ~ 2021년)","kt wiz (2027년 ~ 현재)"],"titles":[],"photo":{"file":"Lewis Thorpe (51276069829) (cropped).jpg","caption":null,"thumb":"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Lewis_Thorpe_%2851276069829%29_%28cropped%29.jpg/330px-Lewis_Thorpe_%2851276069829%29_%28cropped%29.jpg","width":330,"height":528,"page":"https://commons.wikimedia.org/wiki/File:Lewis_Thorpe_(51276069829)_(cropped).jpg","author":"Jeffrey Hyde","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0","large":{"url":"https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Lewis_Thorpe_%2851276069829%29_%28cropped%29.jpg/960px-Lewis_Thorpe_%2851276069829%29_%28cropped%29.jpg","width":960,"height":1537}}},
     {"wiki":"장성우","born":"1990-01-17","height":187,"weight":100,"throws":"우","bats":"우","positions":["포수","1루수"],"nationality":"대한민국","proYear":2008,"draft":"2008년 1차 지명(롯데 자이언츠)","career":["롯데 자이언츠 (2008년 ~ 2015년)","경찰 야구단 (2012년 ~ 2013년)","kt wiz (2015년 ~ 현재)"],"titles":[]},
