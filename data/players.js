@@ -2,7 +2,7 @@
    명단·프로필은 한국어 위키백과(CC BY-SA 4.0). 경기와 관계없는 신상(출신지·연봉·가족)은 담지 않는다. */
 window.BaseballPlayers = {
   "version": 1,
-  "generatedAt": "2026-12-24T16:33:17.080Z",
+  "generatedAt": "2026-12-25T16:38:00.702Z",
   "rosters": {
     "kia": {
       "asOf": "2026-12-22T06:21:33Z",
@@ -361,7 +361,7 @@ window.BaseballPlayers = {
       ]
     },
     "nc": {
-      "asOf": "2026-12-18T02:20:01Z",
+      "asOf": "2026-12-25T03:12:34Z",
       "source": {"name":"위키백과(한국어) 「틀:NC 다이노스 명단」","url":"https://ko.wikipedia.org/wiki/%ED%8B%80%3ANC_%EB%8B%A4%EC%9D%B4%EB%85%B8%EC%8A%A4_%EB%AA%85%EB%8B%A8","license":"CC BY-SA 4.0"},
       "manager": {"number":27,"name":"이호준","wiki":"이호준 (1976년)"},
       "coaches": [
@@ -448,6 +448,7 @@ window.BaseballPlayers = {
         {"id":"nc-1bbgsx6","number":122,"name":"이한","wiki":"이한 (야구 선수)","pos":"IF","note":"","dev":true},
         {"id":"nc-5jvt90","number":125,"name":"유재현","wiki":"유재현 (야구 선수)","pos":"IF","note":"","dev":true},
         {"id":"nc-14mcq8q","number":144,"name":"김명규","wiki":"김명규 (2007년)","pos":"IF","note":"","dev":true},
+        {"id":"nc-17u85z9","number":null,"name":"줄리엔","wiki":"에드워드 줄리엔","pos":"IF","note":""},
         {"id":"nc-13350s9","number":14,"name":"최정원","wiki":"최정원 (야구 선수)","pos":"OF","note":""},
         {"id":"nc-urf0hj","number":23,"name":"천재환","wiki":"천재환","pos":"OF","note":""},
         {"id":"nc-1fwas0o","number":31,"name":"윤준혁","wiki":"윤준혁","pos":"OF","note":""},
@@ -1439,6 +1440,7 @@ window.BaseballPlayers = {
     {"wiki":"김휘집","born":"2002-01-01","height":181,"weight":92,"throws":"우","bats":"우","positions":["3루수","2루수","유격수"],"nationality":"대한민국","proYear":2021,"draft":"2021년 2차 1라운드 9순위(키움 히어로즈)","career":["키움 히어로즈 (2021년 ~ 2024년)","NC 다이노스 (2024년 ~ 현재)"],"titles":[],"photo":{"file":"金揮執 アジアプロ野球チャンピオンシップ 2026-11-12.jpg","caption":null,"thumb":"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/%E9%87%91%E6%8F%AE%E5%9F%B7_%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83%E3%83%81%E3%83%A3%E3%83%B3%E3%83%94%E3%82%AA%E3%83%B3%E3%82%B7%E3%83%83%E3%83%97_2026-11-12.jpg/330px-%E9%87%91%E6%8F%AE%E5%9F%B7_%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83%E3%83%81%E3%83%A3%E3%83%B3%E3%83%94%E3%82%AA%E3%83%B3%E3%82%B7%E3%83%83%E3%83%97_2026-11-12.jpg","width":330,"height":495,"page":"https://commons.wikimedia.org/wiki/File:%E9%87%91%E6%8F%AE%E5%9F%B7_%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83%E3%83%81%E3%83%A3%E3%83%B3%E3%83%94%E3%82%AA%E3%83%B3%E3%82%B7%E3%83%83%E3%83%97_2026-11-12.jpg","author":"AT@wiki","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","large":{"url":"https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/%E9%87%91%E6%8F%AE%E5%9F%B7_%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83%E3%83%81%E3%83%A3%E3%83%B3%E3%83%94%E3%82%AA%E3%83%B3%E3%82%B7%E3%83%83%E3%83%97_2026-11-12.jpg/960px-%E9%87%91%E6%8F%AE%E5%9F%B7_%E3%82%A2%E3%82%B8%E3%82%A2%E3%83%97%E3%83%AD%E9%87%8E%E7%90%83%E3%83%81%E3%83%A3%E3%83%B3%E3%83%94%E3%82%AA%E3%83%B3%E3%82%B7%E3%83%83%E3%83%97_2026-11-12.jpg","width":960,"height":1440}}},
     {"wiki":"김건 (2007년)","born":"2007-05-23","height":180,"weight":81,"throws":"우","bats":"좌","positions":["유격수"],"nationality":"대한민국","proYear":null,"draft":"2026년 4라운드 35순위(NC 다이노스)","career":["NC 다이노스 (2026년 ~ 현재)"],"titles":[]},
     {"wiki":"조현진 (야구 선수)","born":"2002-09-10","height":182,"weight":69,"throws":"우","bats":"좌","positions":["유격수","2루수"],"nationality":"대한민국","proYear":2021,"draft":"2021년 2차 6라운드 52순위(한화 이글스)","career":["한화 이글스 (2021년 ~ 2022년)","NC 다이노스 (2023년 ~ 현재)"],"titles":[]},
+    {"wiki":"에드워드 줄리엔","born":"1999-04-30","height":183,"weight":88,"throws":"우","bats":"좌","positions":["내야수"],"nationality":"캐나다","proYear":2019,"draft":"18라운드 539순위 / (미네소타 트윈스)","career":["미네소타 트윈스 (2023년 ~ 2025년)","콜로라도 로키스 (2026년)","NC 다이노스 (2027년 ~ 현재)"],"titles":[],"photo":{"file":"Edouard Julien (52905379802) (cropped).jpg","caption":null,"thumb":"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Edouard_Julien_%2852905379802%29_%28cropped%29.jpg/330px-Edouard_Julien_%2852905379802%29_%28cropped%29.jpg","width":330,"height":379,"page":"https://commons.wikimedia.org/wiki/File:Edouard_Julien_(52905379802)_(cropped).jpg","author":"Ian D'Andrea","license":"CC BY-SA 2.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/2.0","large":{"url":"https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Edouard_Julien_%2852905379802%29_%28cropped%29.jpg/960px-Edouard_Julien_%2852905379802%29_%28cropped%29.jpg","width":960,"height":1101}}},
     {"wiki":"최정원 (야구 선수)","born":"2000-06-24","height":176,"weight":75,"throws":"우","bats":"좌","positions":["좌익수","중견수","우익수"],"nationality":"대한민국","proYear":2019,"draft":"2019년 2차 7라운드 67순위(NC 다이노스)","career":["NC 다이노스 (2019년 ~ 현재)","상무 야구단 (2022년 ~ 2023년)"],"titles":[]},
     {"wiki":"천재환","born":"1994-04-01","height":181,"weight":83,"throws":"우","bats":"우","positions":["중견수","좌익수","우익수"],"nationality":"대한민국","proYear":2017,"draft":"육성선수 입단(NC 다이노스)","career":["NC 다이노스 (2017년 ~ 2018년, 2021년 ~ 현재)"],"titles":[]},
     {"wiki":"윤준혁","born":"2001-07-26","height":186,"weight":86,"throws":"우","bats":"우","positions":["외야수"],"nationality":"대한민국","proYear":2020,"draft":"2020년 2차 4라운드 32순위(kt wiz)","career":["kt wiz (2020년 ~ 2025년)","NC 다이노스 (2026년 ~ 현재)"],"titles":[]},
