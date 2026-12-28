@@ -2,7 +2,7 @@
    명단·프로필은 한국어 위키백과(CC BY-SA 4.0). 경기와 관계없는 신상(출신지·연봉·가족)은 담지 않는다. */
 window.BaseballPlayers = {
   "version": 1,
-  "generatedAt": "2026-12-27T16:39:48.753Z",
+  "generatedAt": "2026-12-28T19:27:44.963Z",
   "rosters": {
     "kia": {
       "asOf": "2026-12-22T06:21:33Z",
@@ -362,7 +362,7 @@ window.BaseballPlayers = {
       ]
     },
     "nc": {
-      "asOf": "2026-12-25T03:12:34Z",
+      "asOf": "2026-12-28T06:48:40Z",
       "source": {"name":"위키백과(한국어) 「틀:NC 다이노스 명단」","url":"https://ko.wikipedia.org/wiki/%ED%8B%80%3ANC_%EB%8B%A4%EC%9D%B4%EB%85%B8%EC%8A%A4_%EB%AA%85%EB%8B%A8","license":"CC BY-SA 4.0"},
       "manager": {"number":27,"name":"이호준","wiki":"이호준 (1976년)"},
       "coaches": [
@@ -422,6 +422,7 @@ window.BaseballPlayers = {
         {"id":"nc-3103qd","number":null,"name":"박영완","wiki":"박영완","pos":"P","note":""},
         {"id":"nc-jc5gjg","number":null,"name":"서동욱","wiki":"서동욱 (2004년)","pos":"P","note":""},
         {"id":"nc-8hej5x","number":null,"name":"알렉산더","wiki":"제이슨 알렉산더 (야구 선수)","pos":"P","note":""},
+        {"id":"nc-a4bd1","number":null,"name":"우드포드","wiki":"제이크 우드포드","pos":"P","note":""},
         {"id":"nc-onizgy","number":22,"name":"안중열","wiki":"안중열","pos":"C","note":""},
         {"id":"nc-12j4y3h","number":25,"name":"김형준","wiki":"김형준 (1999년)","pos":"C","note":""},
         {"id":"nc-5gtfbk","number":32,"name":"이희성","wiki":"이희성 (2007년)","pos":"C","note":""},
@@ -1421,6 +1422,7 @@ window.BaseballPlayers = {
     {"wiki":"박동수 (1999년)","born":"1999-05-24","height":178,"weight":86,"throws":"우","bats":"우","positions":["투수"],"nationality":"대한민국","proYear":2022,"draft":"2022년 2차 2라운드 20순위(NC 다이노스)","career":["NC 다이노스 (2022년 ~ 현재)","상무 야구단 (2023년 ~ 2024년)"],"titles":[]},
     {"wiki":"박영완","born":"2000-07-22","height":183,"weight":85,"throws":"우","bats":"좌","positions":["투수"],"nationality":"대한민국","proYear":2019,"draft":"2019년 2차 5라운드 48순위(롯데 자이언츠)","career":["롯데 자이언츠 (2019년 ~ 2025년)","NC 다이노스 (2027년 ~ 현재)"],"titles":[]},
     {"wiki":"제이슨 알렉산더 (야구 선수)","born":"1993-03-01","height":190,"weight":90,"throws":"우","bats":"우","positions":["투수"],"nationality":"미국","proYear":2017,"draft":"2017년 아마추어 자유계약 / (로스앤젤레스 에인절스)","career":["밀워키 브루어스 (2022년)","애슬레틱스 (2025년)","휴스턴 애스트로스 (2025년 ~ 2026년)","NC 다이노스 (2027년 ~ 현재)"],"titles":[]},
+    {"wiki":"제이크 우드포드","born":"1996-10-28","height":193,"weight":98,"throws":"우","bats":"우","positions":["투수"],"nationality":"미국","proYear":2015,"draft":"1라운드 39순위 / (세인트루이스 카디널스)","career":["세인트루이스 카디널스 (2020년 ~ 2023년)","시카고 화이트삭스 (2024년)","피츠버그 파이리츠 (2024년)","애리조나 다이아몬드백스 (2025년)","밀워키 브루어스 (2026년)","시카고 컵스 (2026년)","탬파베이 레이스 (2026년)","NC 다이노스 (2027년 ~ 현재)"],"titles":[]},
     {"wiki":"안중열","born":"1995-09-01","height":176,"weight":87,"throws":"우","bats":"우","positions":["포수"],"nationality":"대한민국","proYear":2014,"draft":"2014년 특별우선지명 15순위(kt wiz)","career":["kt wiz (2014년 ~ 2015년)","롯데 자이언츠 (2015년 ~ 2022년)","상무 야구단 (2020년 ~ 2021년)","NC 다이노스 (2023년 ~ 현재)"],"titles":[]},
     {"wiki":"김형준 (1999년)","born":"1999-11-02","height":187,"weight":98,"throws":"우","bats":"우","positions":["포수"],"nationality":"대한민국","proYear":2018,"draft":"2018년 2차 1순위(NC 다이노스)","career":["NC 다이노스(2018년~현재)","상무 야구단(2021년~2022년)"],"titles":[]},
     {"wiki":"이희성 (2007년)","born":"2007-04-01","height":186,"weight":90,"throws":"우","bats":"우","positions":["포수"],"nationality":"대한민국","proYear":2026,"draft":null,"career":["NC 다이노스 (2026년 ~ 현재)"],"titles":[]},
