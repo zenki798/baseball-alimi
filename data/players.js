@@ -2,7 +2,7 @@
    명단·프로필은 한국어 위키백과(CC BY-SA 4.0). 경기와 관계없는 신상(출신지·연봉·가족)은 담지 않는다. */
 window.BaseballPlayers = {
   "version": 1,
-  "generatedAt": "2026-12-28T19:27:44.963Z",
+  "generatedAt": "2026-12-29T18:05:50.953Z",
   "rosters": {
     "kia": {
       "asOf": "2026-12-22T06:21:33Z",
@@ -362,23 +362,20 @@ window.BaseballPlayers = {
       ]
     },
     "nc": {
-      "asOf": "2026-12-28T06:48:40Z",
+      "asOf": "2026-12-29T02:43:12Z",
       "source": {"name":"위키백과(한국어) 「틀:NC 다이노스 명단」","url":"https://ko.wikipedia.org/wiki/%ED%8B%80%3ANC_%EB%8B%A4%EC%9D%B4%EB%85%B8%EC%8A%A4_%EB%AA%85%EB%8B%A8","license":"CC BY-SA 4.0"},
       "manager": {"number":27,"name":"이호준","wiki":"이호준 (1976년)"},
       "coaches": [
         {"number":70,"name":"서재응","wiki":"서재응","role":"수석"},
         {"number":73,"name":"김종호","wiki":"김종호 (1984년)","role":"외야수비/작전주루"},
+        {"number":74,"name":"이승호","wiki":"이승호 (1976년)","role":"불펜"},
         {"number":76,"name":"전민수","wiki":"전민수 (야구인)","role":"타격보조"},
-        {"number":78,"name":"최건용","wiki":"최건용","role":"멘탈코디네이터/훈련조총괄"},
+        {"number":77,"name":"김상훈","wiki":"김상훈 (1977년)","role":"배터리"},
         {"number":79,"name":"조영훈","wiki":"조영훈 (야구인)","role":"타격"},
-        {"number":86,"name":"김종민","wiki":"김종민 (1986년)","role":"배터리"},
-        {"number":90,"name":"손정욱","wiki":"손정욱","role":"불펜"},
+        {"number":80,"name":"지석훈","wiki":"지석훈","role":"수비"},
+        {"number":84,"name":"박용근","wiki":"박용근","role":"작전주루"},
         {"number":99,"name":"이용훈","wiki":"이용훈 (야구인)","role":"투수"},
-        {"number":74,"name":"이승호","wiki":"이승호 (1976년)","role":""},
-        {"number":77,"name":"김상훈","wiki":"김상훈 (1977년)","role":""},
-        {"number":71,"name":"김경태","wiki":"김경태 (1975년)","role":""},
-        {"number":91,"name":"김남형","wiki":"김남형 (야구인)","role":""},
-        {"number":87,"name":"구강현","wiki":"구강현 (야구인)","role":""}
+        {"number":null,"name":"김강민","wiki":"김강민 (야구인)","role":"-- 외야 코디네이터"}
       ],
       "players": [
         {"id":"nc-c6v50m","number":1,"name":"김녹원","wiki":"김녹원","pos":"P","note":""},
