@@ -2,7 +2,7 @@
    명단·프로필은 한국어 위키백과(CC BY-SA 4.0). 경기와 관계없는 신상(출신지·연봉·가족)은 담지 않는다. */
 window.BaseballPlayers = {
   "version": 1,
-  "generatedAt": "2026-12-29T18:05:50.953Z",
+  "generatedAt": "2026-12-30T18:44:09.468Z",
   "rosters": {
     "kia": {
       "asOf": "2026-12-22T06:21:33Z",
