@@ -2,10 +2,10 @@
    명단·프로필은 한국어 위키백과(CC BY-SA 4.0). 경기와 관계없는 신상(출신지·연봉·가족)은 담지 않는다. */
 window.BaseballPlayers = {
   "version": 1,
-  "generatedAt": "2026-12-31T14:56:01.859Z",
+  "generatedAt": "2027-01-01T18:16:07.629Z",
   "rosters": {
     "kia": {
-      "asOf": "2026-12-22T06:21:33Z",
+      "asOf": "2027-01-01T01:50:30Z",
       "source": {"name":"위키백과(한국어) 「틀:KIA 타이거즈 명단」","url":"https://ko.wikipedia.org/wiki/%ED%8B%80%3AKIA_%ED%83%80%EC%9D%B4%EA%B1%B0%EC%A6%88_%EB%AA%85%EB%8B%A8","license":"CC BY-SA 4.0"},
       "manager": {"number":71,"name":"이범호","wiki":"이범호"},
       "coaches": [
@@ -1793,7 +1793,7 @@ window.BaseballPlayers = {
     {"wiki":"황준서","born":"2005-08-22","height":185,"weight":78,"throws":"좌","bats":"좌","positions":["투수"],"nationality":"대한민국","proYear":2024,"draft":"2024년 1라운드 1순위(한화 이글스)","career":["한화 이글스 (2024년 ~ 현재)"],"titles":[]},
     {"wiki":"이교훈","born":"2000-05-29","height":181,"weight":83,"throws":"좌","bats":"좌","positions":["투수"],"nationality":"대한민국","proYear":2019,"draft":"2019년 2차 3라운드 29순위(두산 베어스)","career":["두산 베어스 (2019년 ~ 2026년)","한화 이글스 (2026년 ~ 현재)"],"titles":[]},
     {"wiki":"정이황","born":"2000-03-07","height":193,"weight":93,"throws":"우","bats":"우","positions":["투수"],"nationality":"대한민국","proYear":2019,"draft":"2019년 3라운드 23순위(한화 이글스)","career":["한화 이글스 (2019년 ~ )","질롱코리아 (22/23)"],"titles":[]},
-    {"wiki":"김종수 (1994년)","born":"1994-06-03","height":180,"weight":80,"throws":"우","bats":"우","positions":["투수"],"nationality":"대한민국","proYear":2013,"draft":"2013년 8라운드(한화 이글스)","career":["한화 이글스 (2013년 ~ 현재)"],"titles":[]},
+    {"wiki":"김종수 (1994년)","born":"1994-06-03","height":180,"weight":80,"throws":"우","bats":"우","positions":["투수"],"nationality":"대한민국","proYear":2013,"draft":"2013년 8라운드 74순위(한화 이글스)","career":["한화 이글스 (2013년 ~ 현재)"],"titles":[]},
     {"wiki":"박재규 (2003년)","born":"2003-07-03","height":181,"weight":83,"throws":"우","bats":"우","positions":["투수"],"nationality":"대한민국","proYear":2023,"draft":"2023년 9라운드 81순위(한화 이글스)","career":["한화 이글스 (2023년 ~ 현재)"],"titles":[]},
     {"wiki":"김범준 (2000년생 야구 선수)","born":"2000-09-30","height":176,"weight":84,"throws":"우","bats":"우","positions":["투수"],"nationality":"대한민국","proYear":2020,"draft":"2020년 9라운드 88순위(한화 이글스)","career":["한화 이글스 (2020년 ~ 현재)"],"titles":[]},
     {"wiki":"김서현 (야구 선수)","born":"2004-05-31","height":188,"weight":86,"throws":"우","bats":"우","positions":["투수"],"nationality":"대한민국","proYear":2023,"draft":"2023년 1라운드 1순위(한화 이글스)","career":["한화 이글스 (2023년~현재)"],"titles":[]},
@@ -1817,7 +1817,7 @@ window.BaseballPlayers = {
     {"wiki":"트로이 왓슨","born":"1997-06-11","height":188,"weight":81,"throws":"우","bats":"우","positions":["투수"],"nationality":"미국","proYear":2018,"draft":"15라운드 446순위 / (토론토 블루제이스)","career":["한화 이글스 (2027년 ~ 현재)"],"titles":[]},
     {"wiki":"제시 숄튼스","born":"1994-04-06","height":193,"weight":104,"throws":"우","bats":"우","positions":["투수"],"nationality":"미국","proYear":2016,"draft":"9라운드 264순위 / (샌디에이고 파드리스)","career":["시카고 화이트삭스 (2023년)","탬파베이 레이스 (2025년 ~ 2026년)","한화 이글스 (2027년 ~ 현재)"],"titles":[]},
     {"wiki":"스튜어트 페어차일드","born":"1996-03-17","height":183,"weight":92,"throws":"우","bats":"우","positions":["외야수"],"nationality":"미국","proYear":2017,"draft":"2라운드 38순위 / (신시내티 레즈)","career":["애리조나 다이아몬드백스 (2021년)","시애틀 매리너스 (2022년, 2026년)","샌프란시스코 자이언츠 (2022년)","신시내티 레즈 (2022년 ~ 2024년)","애틀랜타 브레이브스 (2025년)","클리블랜드 가디언스 (2026년)","한화 이글스 (2027년 ~ 현재)"],"titles":[]},
-    {"wiki":"김기중 (야구 선수)","born":"2002-11-16","height":186,"weight":96,"throws":"좌","bats":"좌","positions":["투수"],"nationality":"대한민국","proYear":2021,"draft":"2021년 2차 1라운드 2순위(한화 이글스)","career":["한화 이글스 (2021년 ~ 현재)","상무 야구단 (2026년 ~ 현재)"],"titles":[]},
+    {"wiki":"김기중 (야구 선수)","born":"2002-11-16","height":186,"weight":96,"throws":"좌","bats":"좌","positions":["투수"],"nationality":"대한민국","proYear":2021,"draft":"2021년 2차 1라운드 2순위(한화 이글스)","career":["한화 이글스 (2021년 ~ 현재)","상무 야구단 (2025년 ~ 현재)"],"titles":[]},
     {"wiki":"최재훈 (야구 선수)","born":"1989-08-27","height":178,"weight":94,"throws":"우","bats":"우","positions":["포수"],"nationality":"대한민국","proYear":2008,"draft":"육성선수 입단(두산 베어스)","career":["두산 베어스 (2008년 ~ 2017년)","경찰 야구단 (2010년 ~ 2011년)","한화 이글스 (2017년 ~ 현재)"],"titles":["2011년 북부리그 타점왕"],"photo":{"file":"Choi Jaehoon 2025.jpg","caption":"2025년 6월 11일 대전 두산전에 앞서 훈련하는 최재훈.","thumb":"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Choi_Jaehoon_2025.jpg/330px-Choi_Jaehoon_2025.jpg","width":330,"height":440,"page":"https://commons.wikimedia.org/wiki/File:Choi_Jaehoon_2025.jpg","author":"Seohae1999","license":"CC BY-SA 4.0","licenseUrl":"https://creativecommons.org/licenses/by-sa/4.0","large":{"url":"https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Choi_Jaehoon_2025.jpg/960px-Choi_Jaehoon_2025.jpg","width":960,"height":1280}}},
     {"wiki":"이재원 (1988년)","born":"1988-02-24","height":185,"weight":98,"throws":"우","bats":"우","positions":["포수"],"nationality":"대한민국","proYear":2006,"draft":"2006년 1차 지명(SK 와이번스)","career":["SK 와이번스 (2006년~2020년)","상무 야구단 (2011년~2012년)","SSG 랜더스 (2021년~2023년)","한화 이글스 (2024년~2026년)","한화 이글스 잔류군배터리코치 (2026년)","한화 이글스 1군 배터리코치 (2027년~현재)"],"titles":["2014년 조아제약 프로야구대상 기량 발전상"]},
     {"wiki":"장규현","born":"2002-06-28","height":183,"weight":95,"throws":"우","bats":"좌","positions":["포수"],"nationality":"대한민국","proYear":2021,"draft":"2021년 2차 4라운드 32순위(한화 이글스)","career":["한화 이글스 (2021년 ~ 현재)","상무 야구단 (2022년 ~ 2023년)"],"titles":[]},
